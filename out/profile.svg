@@ -8,7 +8,7 @@
 <text x="1044" y="111" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="end"></text>
 <rect x="56" y="154" width="316" height="94" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
 <text x="76" y="184" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.2">TOTAL CITATIONS</text>
-<text x="76" y="226" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start">110</text>
+<text x="76" y="226" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start">113</text>
 <rect x="392" y="154" width="316" height="94" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
 <text x="412" y="184" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.2">H-INDEX</text>
 <text x="412" y="226" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start">3</text>
@@ -22,7 +22,7 @@
 <text x="119" y="387" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="650" text-anchor="start">Quantum circuit synthesis with diffusion models</text>
 <text x="119" y="412" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start">Florian Fürrutter, Gorka Muñoz-Gil, Hans J. Briegel</text>
 <text x="119" y="435" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start">Nature Machine Intelligence</text>
-<text x="944" y="400" fill="#12805C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end">94</text>
+<text x="944" y="400" fill="#12805C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end">97</text>
 <text x="944" y="423" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" text-anchor="end" letter-spacing="0.8">CITATIONS</text>
 <text x="1020" y="400" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" text-anchor="end">2024</text>
 <text x="1020" y="423" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" text-anchor="end" letter-spacing="0.8">YEAR</text>
@@ -39,11 +39,11 @@
 <text x="77" y="612" fill="#2563EB" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">03</text>
 <text x="119" y="603" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="650" text-anchor="start">Disentanglement by means of action-induced representations</text>
 <text x="119" y="628" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start">Gorka Muñoz-Gil, Hendrik Poulsen Nautrup, Arunava Majumder, Paulin de Schoulepnikoff, Florian Fürrutter, Marius Krumm, Hans J. Briegel</text>
-<text x="119" y="651" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start">arXiv</text>
+<text x="119" y="651" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start">Transactions on machine learning research</text>
 <text x="944" y="616" fill="#12805C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end">2</text>
 <text x="944" y="639" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" text-anchor="end" letter-spacing="0.8">CITATIONS</text>
 <text x="1020" y="616" fill="#172033" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" text-anchor="end">2026</text>
 <text x="1020" y="639" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" text-anchor="end" letter-spacing="0.8">YEAR</text>
 <text x="56" y="720" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="start" letter-spacing="0.9">DATA SOURCE  ·  OPENALEX PROFILE</text>
-<text x="1044" y="720" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="end" letter-spacing="0.8">UPDATED 2026-11-30 UTC</text>
+<text x="1044" y="720" fill="#68758A" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" text-anchor="end" letter-spacing="0.8">UPDATED 2026-12-04 UTC</text>
 </svg>
